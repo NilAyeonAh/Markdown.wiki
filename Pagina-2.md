@@ -1,1 +1,4 @@
-Pag. 2
+TABLA | Gatitos
+------------ | -------------
+Meow | Gato
+Guau | Perro
